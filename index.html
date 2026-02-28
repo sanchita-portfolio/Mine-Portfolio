@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanchita_Portfolio website
+    </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(9, 3, 63);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: blue;
+            align-items: center;
+            height: 90px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 25px;
+
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(114, 4, 126);
+            font-size: 1.02rem;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 80px 0;
+
+
+        }
+
+        .firstsection>div {
+            height: 100vh;
+            background-color: #0f0f0f;
+            color: white;
+            width: 50%;
+
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .leftsection img {
+
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #00adb5;
+            margin-bottom: 20px;
+        }
+
+        .leftsection h1 {
+            font-size: 3rem;
+            margin: 10px 0;
+        }
+
+        .leftsection p {
+            color: aqua;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .rightsection img {
+            width: 80%;
+
+        }
+
+        .purple {
+            color: blue;
+        }
+
+        #element {
+            color: lavender;
+        }
+
+        .secondsection {
+            max-width: 80vw;
+            margin: auto;
+        }
+
+        .info p {
+            margin: 5px;
+            font-size: 14px;
+            color: white;
+
+        }
+
+        .secondsection {
+
+            color: white;
+            text-align: center;
+            padding: 100px 30px;
+        }
+
+        .secondsection h1 {
+            color: red;
+        }
+
+        .thirdsection {
+            background-color: bisque;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            margin: 80px;
+
+        }
+
+        .thirdsection h2 {
+            font-size: 28px;
+            color: coral;
+            margin-bottom: 40px;
+
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+            cursor: pointer;
+        }
+
+        .skill-card {
+            background-color: #1a1a1a;
+            padding: 20px;
+            width: 200px;
+            border-radius: 10px;
+            ;
+            text-align: left;
+            transition: 0.35;
+        }
+
+        .skill-card:hover {
+            transform: translateY(5px);
+            box-shadow: 0 0 15px rgba(0, 173, 181, 0.3);
+        }
+
+        .skill-card h3 {
+            color: rgb(3, 75, 158);
+            font-size: 25px;
+        }
+
+        .fourthsection {
+            font-size: 28px;
+            background-color: rgb(17, 3, 73);
+            margin-bottom: 30px;
+        }
+
+        .fourthsection h2 {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            margin: 40px 0;
+            padding: 20px 40px;
+            margin-left: 80px;
+
+            width: 50%;
+
+
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            background-color: rgb(26, 14, 83);
+            height: 50vh;
+            margin: 50px;
+
+
+
+
+        }
+
+        .project-card {
+            background-color: rgb(2, 31, 43);
+            border-radius: 10px;
+            transition: 3s;
+            cursor: pointer;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: #0f0f0f;
+        }
+
+        .fifthsection {
+            background-color: ghostwhite;
+            color: black;
+            margin: 40px 0;
+            height: 50vh;
+
+
+
+        }
+
+        .fifthsection h2 {
+            align-items: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            margin-left: 50px;
+
+        }
+
+        .contact-buttons button {
+            height: 40px;
+            width: 200px;
+            border-radius: 10px;
+            background-color: rgb(81, 156, 82);
+            margin-left: 30px;
+            margin-top: 30px;
+            transition: 3s;
+
+        }
+
+        .contact-buttons button a {
+            color: white;
+        }
+
+        .contact-buttons button:hover {
+            transform: translate(-5px);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">
+                My portfolio
+            </div>
+            <div class="right">
+                <ul>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Skills">Skills</a></li>
+                    <li><a href="#Projects">Projects</a></li>
+                    <li><a href="#Contacts">Contacts</a></li>
+
+                </ul>
+
+            </div>
+
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="Home" class="firstsection">
+            <div class="leftsection">
+                <img src="LiCaL3x.jpg" alt="Profile Photo">
+                <h1>Sanchita Tamang</h1>
+                <p>BIT student .web development enthusiast</p>
+
+                <!-- Element to contain animated typing -->
+                <span id="element"></span>
+
+            </div>
+            <div class="info">
+                <p>📧tamangsanchita1.com@gmail.com</p>
+                <p>📞9768428998</p>
+                <p>📍Kathmandu,Nepal</p>
+
+            </div>
+
+        </section>
+        <section id="About" class="secondsection">
+            <h1>
+                About Me
+            </h1>
+            <p>I am currently pursuing a BIT degree and learning we development . I am exploring html,css and
+                programming concepts . I am passionate about creating user-friendly websites . I am eager to learn new
+                things and want to continue in tech field. </p>
+        </section>
+        <section id="Skills" class="thirdsection">
+
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Responsive Design</li>
+                    </ul>
+
+                </div>
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>C++</li>
+                        <li>Javascript basics</li>
+                        <li>Problem solving</li>
+                    </ul>
+
+                </div>
+                <div class="skill-card">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>VS Code</li>
+                        <li>GitHub</li>
+                        <li>Figma</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+        <section id="Projects" class="fourthsection">
+            <h2>My Projects</h2>
+            <div class="project-container">
+                <div class="project-card">
+                    <h3>Student Marksheet Website</h3>
+                    <p>Created a simple marksheet layout using html and css.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Simple calculator UI</h3>
+                    <p>Designed a calculator interface with buttons and styling .</p>
+
+                </div>
+                <div class="project-card">
+                    <h3>Personal Blog layout</h3>
+                    <p>Built a modern blog page with responsive design and clea layout.</p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+        <section id="Contacts" class="fifthsection">
+            <h2>Contact Me</h2>
+            <div class="contact-buttons">
+                <button><a href="https://wa.me/9779768428998" target="blank" class="btn-whatsapp">Chat with me on
+                        whatsapp</a>
+                </button>
+
+            </div>
+
+        </section>
+    </main>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <!-- Setup and start animation! -->
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['BIT first semester student.', '&amp; Learning html and css.'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
